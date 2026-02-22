@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="فهد - مطور ويب احترافي | تطوير مواقع، واجهات تفاعلية، Laravel">
+<meta name="keywords" content="مطور ويب، تطوير مواقع، Laravel، HTML، CSS، JavaScript، فهد">
+<title>فهد | مطور ويب احترافي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-follower"></div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <div class="nav-logo">FAHAD</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about"     data-ar="عني"      data-en="About">عني</a></li>
+    <li><a href="#services"  data-ar="الخدمات"  data-en="Services">الخدمات</a></li>
+    <li><a href="#pricing"   data-ar="الباقات"  data-en="Pricing">الباقات</a></li>
+    <li><a href="#portfolio" data-ar="أعمالي"   data-en="Portfolio">أعمالي</a></li>
+    <li><a href="#contact"   data-ar="تواصل"    data-en="Contact">تواصل</a></li>
+    <li><button id="lang-btn">EN</button></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <canvas id="canvas-bg"></canvas>
+
+  <div class="hero-content" id="heroContent">
+    <div class="hero-badge" data-ar="متاح للعمل الآن" data-en="Available for work">متاح للعمل الآن</div>
+    <h1 class="hero-name"><span class="hero-name-text">فهد</span></h1>
+    <p class="hero-title" data-ar="مطور ويب / Web Developer" data-en="Web Developer / مطور ويب">مطور ويب / Web Developer</p>
+    <p class="hero-tagline"
+       data-ar='أحوّل <span>الأفكار</span> إلى تجارب رقمية <span>مذهلة</span>'
+       data-en='I turn <span>ideas</span> into <span>stunning</span> digital experiences'>
+      أحوّل <span>الأفكار</span> إلى تجارب رقمية <span>مذهلة</span>
+    </p>
+    <div class="hero-cta">
+      <a href="https://wa.me/966536771545" target="_blank" class="btn-whatsapp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.12.554 4.112 1.523 5.84L.057 23.25a.75.75 0 00.916.921l5.515-1.457A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.955 9.955 0 01-5.077-1.386l-.364-.216-3.773.998.997-3.694-.237-.38A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <span data-ar="تواصل عبر واتساب" data-en="Chat on WhatsApp">تواصل عبر واتساب</span>
+      </a>
+      <a href="#portfolio" class="btn-outline" data-ar="مشاهدة الأعمال" data-en="View Portfolio">مشاهدة الأعمال</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span data-ar="اكتشف" data-en="Scroll">اكتشف</span>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-label" data-ar="التعريف" data-en="About Me">التعريف</div>
+    <h2 class="section-title reveal" data-ar="من <span>أنا؟</span>" data-en="Who <span>Am I?</span>">من <span>أنا؟</span></h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <p data-ar="أنا <strong>فهد</strong>، مطور ويب شغوف بصناعة تجارب رقمية استثنائية تجمع بين الجماليات البصرية والأداء العالي."
+           data-en="I'm <strong>Fahad</strong>, a passionate web developer who crafts exceptional digital experiences combining stunning aesthetics with high performance.">
+          أنا <strong>فهد</strong>، مطور ويب شغوف بصناعة تجارب رقمية استثنائية تجمع بين الجماليات البصرية والأداء العالي.
+        </p>
+        <p data-ar="أؤمن أن كل موقع إلكتروني يجب أن يكون تحفة فنية قبل أن يكون أداة عمل. أعمل على إيجاد التوازن المثالي بين التصميم الإبداعي والكود النظيف."
+           data-en="I believe every website should be a work of art before it's a business tool. I strive for the perfect balance between creative design and clean code.">
+          أؤمن أن كل موقع إلكتروني يجب أن يكون تحفة فنية قبل أن يكون أداة عمل. أعمل على إيجاد التوازن المثالي بين التصميم الإبداعي والكود النظيف.
+        </p>
+        <p data-ar="تخصصي يشمل بناء واجهات مستخدم متقدمة، وتطوير تطبيقات ويب ديناميكية باستخدام Laravel، مع الاهتمام الشديد بالتفاصيل الدقيقة."
+           data-en="My specialties include advanced UI development, dynamic web apps with Laravel, and extreme attention to detail.">
+          تخصصي يشمل بناء واجهات مستخدم متقدمة، وتطوير تطبيقات ويب ديناميكية باستخدام Laravel، مع الاهتمام الشديد بالتفاصيل الدقيقة.
+        </p>
+      </div>
+
+      <div class="skills-grid reveal-right">
+        <div class="skill-card tilt-card">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML5</div>
+          <div class="skill-bar-bg"><div class="skill-bar" data-width="95"></div></div>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS3</div>
+          <div class="skill-bar-bg"><div class="skill-bar" data-width="92"></div></div>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-bar-bg"><div class="skill-bar" data-width="88"></div></div>
+        </div>
+        <div class="skill-card tilt-card">
+          <div class="skill-icon">🔥</div>
+          <div class="skill-name">Laravel</div>
+          <div class="skill-bar-bg"><div class="skill-bar" data-width="85"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-label" data-ar="ماذا أقدم" data-en="What I Offer">ماذا أقدم</div>
+    <h2 class="section-title reveal" data-ar="<span>خدماتي</span>" data-en="My <span>Services</span>"><span>خدماتي</span></h2>
+
+    <div class="services-grid">
+      <div class="service-card tilt-card reveal">
+        <div class="service-icon">🏗️</div>
+        <h3 data-ar="تطوير مواقع احترافية" data-en="Professional Web Development">تطوير مواقع احترافية</h3>
+        <p data-ar="بناء مواقع ويب كاملة بمستوى احترافي عالٍ، بكود نظيف وسريع وآمن."
+           data-en="Building complete websites at a high professional level with clean, fast, and secure code.">
+          بناء مواقع ويب كاملة بمستوى احترافي عالٍ، بكود نظيف وسريع وآمن.
+        </p>
+      </div>
+      <div class="service-card tilt-card reveal">
+        <div class="service-icon">✨</div>
+        <h3 data-ar="واجهات تفاعلية" data-en="Interactive Interfaces">واجهات تفاعلية</h3>
+        <p data-ar="تصميم وتطوير واجهات مستخدم مبهرة بأنيميشن احترافية ومايكرو تفاعلات سلسة."
+           data-en="Designing and developing stunning UIs with professional animations and smooth micro-interactions.">
+          تصميم وتطوير واجهات مستخدم مبهرة بأنيميشن احترافية ومايكرو تفاعلات سلسة.
+        </p>
+      </div>
+      <div class="service-card tilt-card reveal">
+        <div class="service-icon">🚀</div>
+        <h3 data-ar="مواقع ديناميكية بـ Laravel" data-en="Dynamic Sites with Laravel">مواقع ديناميكية بـ Laravel</h3>
+        <p data-ar="تطوير تطبيقات ويب متكاملة بقاعدة بيانات ونظام تسجيل دخول ولوحة تحكم."
+           data-en="Building full-stack web apps with databases, authentication, and admin panels.">
+          تطوير تطبيقات ويب متكاملة بقاعدة بيانات ونظام تسجيل دخول ولوحة تحكم.
+        </p>
+      </div>
+      <div class="service-card tilt-card reveal">
+        <div class="service-icon">📱</div>
+        <h3 data-ar="تصميم متجاوب" data-en="Responsive Design">تصميم متجاوب</h3>
+        <p data-ar="موقعك يبدو مثالياً على كل الأجهزة، من الهاتف إلى شاشات الكمبيوتر الكبيرة."
+           data-en="Your site looks perfect on every device, from mobile to large desktop screens.">
+          موقعك يبدو مثالياً على كل الأجهزة، من الهاتف إلى شاشات الكمبيوتر الكبيرة.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-label" data-ar="الأسعار" data-en="Pricing">الأسعار</div>
+    <h2 class="section-title reveal" data-ar="<span>باقات</span> الأسعار" data-en="Pricing <span>Packages</span>"><span>باقات</span> الأسعار</h2>
+
+    <div class="pricing-grid">
+
+      <!-- Basic -->
+      <div class="price-card tilt-card reveal">
+        <div class="price-plan" data-ar="الباقة الأساسية" data-en="BASIC PLAN">الباقة الأساسية</div>
+        <div class="price-name" data-ar="Basic" data-en="Basic">Basic</div>
+        <div class="price-old" data-ar="750 ريال" data-en="750 SAR">750 ريال</div>
+        <div class="price-new">450 <span data-ar="ريال" data-en="SAR">ريال</span></div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li data-ar="صفحة واحدة احترافية"         data-en="One professional page">صفحة واحدة احترافية</li>
+          <li data-ar="تصميم متجاوب لجميع الشاشات"  data-en="Fully responsive design">تصميم متجاوب لجميع الشاشات</li>
+          <li data-ar="أنيميشن احترافي"              data-en="Professional animations">أنيميشن احترافي</li>
+          <li data-ar="تحسين سرعة الموقع"            data-en="Site speed optimization">تحسين سرعة الموقع</li>
+        </ul>
+        <a href="https://wa.me/966536771545?text=السلام عليكم، أريد الاستفسار عن الباقة الأساسية"
+           target="_blank" class="price-cta"
+           data-ar="اطلب عبر واتساب 💬" data-en="Order via WhatsApp 💬">اطلب عبر واتساب 💬</a>
+      </div>
+
+      <!-- Standard -->
+      <div class="price-card featured tilt-card reveal">
+        <div class="price-badge" data-ar="الأكثر طلباً ⭐" data-en="Most Popular ⭐">الأكثر طلباً ⭐</div>
+        <div class="price-plan" data-ar="الباقة المتقدمة"  data-en="STANDARD PLAN">الباقة المتقدمة</div>
+        <div class="price-name" data-ar="Standard"         data-en="Standard">Standard</div>
+        <div class="price-old" data-ar="1250 ريال"         data-en="1,250 SAR">1250 ريال</div>
+        <div class="price-new">750 <span data-ar="ريال" data-en="SAR">ريال</span></div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li data-ar="عدة صفحات احترافية"        data-en="Multiple professional pages">عدة صفحات احترافية</li>
+          <li data-ar="تصميم مخصص بالكامل"         data-en="Fully custom design">تصميم مخصص بالكامل</li>
+          <li data-ar="تأثيرات متقدمة"             data-en="Advanced effects">تأثيرات متقدمة</li>
+          <li data-ar="دعم تعديلات شهر كامل"       data-en="One month revision support">دعم تعديلات شهر كامل</li>
+          <li data-ar="HTML / CSS / JS فقط"        data-en="Pure HTML / CSS / JS">HTML / CSS / JS فقط</li>
+        </ul>
+        <a href="https://wa.me/966536771545?text=السلام عليكم، أريد الاستفسار عن الباقة المتقدمة"
+           target="_blank" class="price-cta"
+           data-ar="اطلب عبر واتساب 💬" data-en="Order via WhatsApp 💬">اطلب عبر واتساب 💬</a>
+      </div>
+
+      <!-- Premium -->
+      <div class="price-card tilt-card reveal">
+        <div class="price-plan" data-ar="الباقة الاحترافية" data-en="PREMIUM PLAN">الباقة الاحترافية</div>
+        <div class="price-name" data-ar="Premium"            data-en="Premium">Premium</div>
+        <div class="price-old" data-ar="6500 ريال"           data-en="6,500 SAR">6500 ريال</div>
+        <div class="price-new">5,000 <span data-ar="ريال" data-en="SAR">ريال</span></div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li data-ar="موقع كبير متكامل"        data-en="Full large-scale website">موقع كبير متكامل</li>
+          <li data-ar="قاعدة بيانات"             data-en="Database">قاعدة بيانات</li>
+          <li data-ar="نظام تسجيل دخول"          data-en="Authentication system">نظام تسجيل دخول</li>
+          <li data-ar="لوحة تحكم للإدارة"        data-en="Admin dashboard">لوحة تحكم للإدارة</li>
+          <li data-ar="نظام صلاحيات"             data-en="Permissions system">نظام صلاحيات</li>
+          <li data-ar="إدارة المحتوى"            data-en="Content management">إدارة المحتوى</li>
+          <li data-ar="تصميم احترافي متكامل"     data-en="Full professional design">تصميم احترافي متكامل</li>
+        </ul>
+        <a href="https://wa.me/966536771545?text=السلام عليكم، أريد الاستفسار عن الباقة الاحترافية"
+           target="_blank" class="price-cta"
+           data-ar="اطلب عبر واتساب 💬" data-en="Order via WhatsApp 💬">اطلب عبر واتساب 💬</a>
+      </div>
+
+    </div>
+
+    <!-- Payment Policy -->
+    <h3 class="reveal" style="text-align:center;margin-top:3rem;font-size:1.2rem;color:var(--text-muted);"
+        data-ar="💳 سياسة الدفع" data-en="💳 Payment Policy">💳 سياسة الدفع</h3>
+    <div class="payment-policy reveal">
+      <div class="payment-step">
+        <div class="payment-num">١</div>
+        <h4 data-ar="الدفعة الأولى"  data-en="First Payment">الدفعة الأولى</h4>
+        <p  data-ar="50% من قيمة المشروع مقدماً قبل البدء" data-en="50% of project value upfront">50% من قيمة المشروع مقدماً قبل البدء</p>
+      </div>
+      <div class="payment-step">
+        <div class="payment-num">٢</div>
+        <h4 data-ar="بدء العمل"   data-en="Work Begins">بدء العمل</h4>
+        <p  data-ar="يبدأ العمل فوراً بعد استلام الدفعة الأولى" data-en="Work starts immediately after first payment">يبدأ العمل فوراً بعد استلام الدفعة الأولى</p>
+      </div>
+      <div class="payment-step">
+        <div class="payment-num">٣</div>
+        <h4 data-ar="التسليم"     data-en="Delivery">التسليم</h4>
+        <p  data-ar="تسليم المشروع كاملاً بعد سداد المبلغ المتبقي" data-en="Full delivery after remaining payment">تسليم المشروع كاملاً بعد سداد المبلغ المتبقي</p>
+      </div>
+      <div class="payment-step">
+        <div class="payment-num">٤</div>
+        <h4 data-ar="الدفعة الأخيرة" data-en="Final Payment">الدفعة الأخيرة</h4>
+        <p  data-ar="50% المتبقية بعد الانتهاء من المشروع" data-en="Remaining 50% after completion">50% المتبقية بعد الانتهاء من المشروع</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-label" data-ar="الأعمال" data-en="Portfolio">الأعمال</div>
+    <h2 class="section-title reveal" data-ar="<span>أعمالي</span>" data-en="My <span>Work</span>"><span>أعمالي</span></h2>
+
+    <div class="portfolio-showcase reveal">
+      <div class="portfolio-quote">
+        <span data-ar="ما يحتاج أوريك أعمالي…" data-en="Why show you examples...">ما يحتاج أوريك أعمالي…</span>
+        <br>
+        <span class="highlight" data-ar="شوف التحفة الفنية هذي 👆" data-en="This masterpiece IS my portfolio 👆">شوف التحفة الفنية هذي 👆</span>
+      </div>
+      <p class="portfolio-sub"
+         data-ar="الموقع الذي تتصفحه الآن هو أفضل دليل على مستوى عملي"
+         data-en="The very website you're browsing now is the best proof of my capabilities">
+        الموقع الذي تتصفحه الآن هو أفضل دليل على مستوى عملي
+      </p>
+      <div class="portfolio-arrow">↑</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label" data-ar="تواصل معي" data-en="Get In Touch">تواصل معي</div>
+    <h2 class="section-title reveal" data-ar="هل أنت جاهز <span>للبدء؟</span>" data-en="Ready to <span>Start?</span>">هل أنت جاهز <span>للبدء؟</span></h2>
+
+    <div class="contact-wrapper">
+
+      <!-- Quick Contact Info -->
+      <div class="contact-items reveal">
+        <a href="tel:0536771545" class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label" data-ar="رقم الجوال" data-en="Phone">رقم الجوال</div>
+            <div class="contact-value">0536771545</div>
+          </div>
+        </a>
+        <a href="mailto:iixfodixf@gmail.com" class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</div>
+            <div class="contact-value">iixfodixf@gmail.com</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- WhatsApp CTA -->
+      <div class="contact-whatsapp-block reveal">
+        <h3 data-ar="تواصل معي مباشرةً عبر واتساب 💬" data-en="Reach me directly on WhatsApp 💬">تواصل معي مباشرةً عبر واتساب 💬</h3>
+        <p data-ar="أسرع طريقة للتواصل، أرد خلال دقائق!" data-en="The fastest way to reach me — I reply within minutes!">أسرع طريقة للتواصل، أرد خلال دقائق!</p>
+        <a href="https://wa.me/966536771545?text=السلام عليكم فهد، أريد التواصل معك بخصوص مشروع"
+           target="_blank" class="btn-whatsapp">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.12.554 4.112 1.523 5.84L.057 23.25a.75.75 0 00.916.921l5.515-1.457A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.955 9.955 0 01-5.077-1.386l-.364-.216-3.773.998.997-3.694-.237-.38A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          <span data-ar="ابدأ المحادثة الآن" data-en="Start Chatting Now">ابدأ المحادثة الآن</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p data-ar="صُنع بـ <span>❤️</span> بواسطة فهد · جميع الحقوق محفوظة © 2026"
+     data-en="Crafted with <span>❤️</span> by Fahad · All rights reserved © 2026">
+    صُنع بـ <span>❤️</span> بواسطة فهد · جميع الحقوق محفوظة © 2026
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
